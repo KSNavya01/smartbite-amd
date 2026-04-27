@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartBite - Context-Aware Food Assistant</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>🍏 SmartBite</h1>
+            <p>Your context-aware food & health assistant</p>
+        </header>
+
+        <main>
+            <div class="daily-tip-card">
+                <h3>💡 Daily Health Tip</h3>
+                <p id="daily-tip-text">Loading tip...</p>
+            </div>
+
+            <div class="form-section">
+                <div class="input-group">
+                    <label for="mood">How are you feeling?</label>
+                    <select id="mood" required>
+                        <option value="" disabled selected>Select your mood</option>
+                        <option value="tired">🥱 Tired</option>
+                        <option value="energetic">⚡ Energetic</option>
+                        <option value="stressed">😰 Stressed</option>
+                        <option value="sick">🤒 Sick</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="time">Time of Day</label>
+                    <select id="time" required>
+                        <option value="" disabled selected>Select time</option>
+                        <option value="morning">🌅 Morning</option>
+                        <option value="afternoon">☀️ Afternoon</option>
+                        <option value="night">🌙 Night</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="weather">Current Weather</label>
+                    <select id="weather" required>
+                        <option value="" disabled selected>Select weather</option>
+                        <option value="hot">🥵 Hot</option>
+                        <option value="cold">🥶 Cold</option>
+                        <option value="rainy">🌧️ Rainy</option>
+                    </select>
+                </div>
+
+                <button id="get-recommendation-btn">Get Recommendation ✨</button>
+                <div id="error-message" class="error hidden">Please select all options to get a recommendation!</div>
+            </div>
+
+            <div id="result-section" class="result-card hidden">
+                <h2>🍽️ Your Smart Recommendation</h2>
+                <div class="food-suggestion" id="food-suggestion"></div>
+                <div class="health-benefit">
+                    <strong>🩺 Health Benefit:</strong>
+                    <span id="health-benefit"></span>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
